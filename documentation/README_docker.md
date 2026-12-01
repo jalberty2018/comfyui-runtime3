@@ -41,7 +41,7 @@
 | cuDNN     | `9`                  |
 | Triton    | `3.7.1`              |
 | onnxruntime-gpu | `1.22.*`     |
-| ComfyUI | `0.46.0` |
+| ComfyUI | `0.47.0` |
 | Native llama.cpp | `b11115` |
 | CodeServer | `latest`          |
 
