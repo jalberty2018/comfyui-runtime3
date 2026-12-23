@@ -98,6 +98,7 @@ RUN ldconfig
 
 # ComfyUI release version
 ARG COMFYUI_VERSION=v0.50.0
+ENV COMFYUI_VERSION=${COMFYUI_VERSION}
 
 # Clone ComfyUI
 RUN --mount=type=cache,target=/root/.cache/git \
@@ -140,7 +141,7 @@ COPY --chmod=755 civitai_red_environment.py /usr/local/bin/civitai_red
 COPY THIRD_PARTY_NOTICES.md MODEL_USAGE.md /usr/share/doc/comfyui-runtime3/
 
 # Labels
-LABEL org.opencontainers.image.title="Base image ComfyUI 0.50.0 + code-server + downloaders" \
+LABEL org.opencontainers.image.title="Base image ComfyUI ${COMFYUI_VERSION} + code-server + downloaders" \
       org.opencontainers.image.description="ComfyUI + NVIDIA VFX nodes + flash-attn + native llama.cpp + llama-cpp-python + sageattention + onnxruntime-gpu + torch_generic_nms + code-server + civitai downloader + huggingface_hub" \
       org.opencontainers.image.source="https://hub.docker.com/r/ls250824/comfyui-runtime3" \
       org.opencontainers.image.licenses=""
