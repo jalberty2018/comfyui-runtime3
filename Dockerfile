@@ -11,7 +11,7 @@ WORKDIR /
 COPY constraints.txt /constraints.txt
 
 # Pre-built native llama.cpp CUDA release from Hugging Face
-ARG LLAMA_CPP_TAG=b11115
+ARG LLAMA_CPP_TAG=b12464
 
 # Install Hugging Face CLI before downloading the wheels
 RUN --mount=type=cache,target=/root/.cache/pip \
