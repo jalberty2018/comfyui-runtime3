@@ -9,7 +9,7 @@
 - CUDA 13.0 support
 - Includes NVIDIA VFX custom nodes for super resolution, HDR conversion and
   frame generation, with `nvidia-vfx==0.2.0.0`.
-- Includes native llama.cpp `b10218` for CUDA 13.0 and `llama-cpp-python`
+- Includes native llama.cpp `b12464` for CUDA 13.0 and `llama-cpp-python`
   `0.3.35` as separate installations.
 - This image does not start any services; use `ls250824/run-x` for that.
 

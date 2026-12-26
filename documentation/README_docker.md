@@ -6,7 +6,7 @@
 - This image does not start any services; use `ls250824/run-x` for that.
 - Based on [`ls250824/pytorch-cuda-ubuntu-runtime:22092026`](https://hub.docker.com/r/ls250824/pytorch-cuda-ubuntu-runtime/tags?name=22092026).
 - That base image already integrates the official `pytorch/pytorch:2.12.1-cuda13.0-cudnn9-runtime` image; do not install PyTorch or CUDA again in this image.
-- Includes native llama.cpp `b11115` and `llama-cpp-python` `0.3.35` as
+- Includes native llama.cpp `b12464` and `llama-cpp-python` `0.3.35` as
   separate installations so their shared libraries cannot override each other.
 
 ## Websites
@@ -42,7 +42,7 @@
 | Triton    | `3.7.1`              |
 | onnxruntime-gpu | `1.22.*`     |
 | ComfyUI | `0.50.0` |
-| Native llama.cpp | `b11115` |
+| Native llama.cpp | `b12464` |
 | CodeServer | `latest`          |
 
 The PyTorch, torchvision, torchaudio, Triton and CUDA versions above match the
@@ -75,7 +75,7 @@ The ComfyUI [custom nodes](https://github.com/Comfy-Org/ComfyUI_Nvidia_VFX_Nodes
 
 The wheels and native archive are downloaded from
 [LS110824/attentions-llama-cuda130](https://huggingface.co/LS110824/attentions-llama-cuda130).
-The native archive is `llama-cpp-b11115-cu130-linux-x86_64.tar.gz`.
+The native archive is [llama-cpp-b12464-cu130-linux-x86_64.tar.gz](https://huggingface.co/LS110824/attentions-llama-cuda130/blob/main/llama-cpp-b12464-cu130-linux-x86_64.tar.gz).
 The image installs it under `/opt/llama.cpp`. The included commands, such as `llama-cli`, `llama-server`, and `llama-bench`, are available through `PATH`.
 
 The archive is built for CUDA 13.0 on Linux `x86_64`. Its binaries use an
